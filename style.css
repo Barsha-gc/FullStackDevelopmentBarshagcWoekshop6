@@ -1,0 +1,201 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ===== BODY — centers everything ===== */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* ===== MAIN CONTAINER ===== */
+.container {
+    width: 100%;
+    max-width: 1100px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 18px;
+    padding: 35px;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== HEADINGS ===== */
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 600;
+    color: #2d2d2d;
+    letter-spacing: 1px;
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #667eea, #5a67d8);
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.35);
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 25px rgba(102, 126, 234, 0.45);
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, #ff5f6d, #ffc371);
+    box-shadow: 0 8px 20px rgba(255, 95, 109, 0.35);
+}
+
+.btn-danger:hover {
+    box-shadow: 0 12px 25px rgba(255, 95, 109, 0.45);
+}
+
+/* ===== TABLE ===== */
+.table-wrapper {
+    margin-top: 25px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+thead {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #fff;
+}
+
+thead th {
+    padding: 14px;
+    font-size: 14px;
+    font-weight: 500;
+    text-align: center;
+}
+
+tbody td {
+    padding: 12px;
+    font-size: 14px;
+    text-align: center;
+    color: #333;
+}
+
+tbody tr:nth-child(even) {
+    background: #f4f6fb;
+}
+
+tbody tr:hover {
+    background: rgba(102, 126, 234, 0.1);
+    transition: 0.3s;
+}
+
+/* ===== ACTION LINKS ===== */
+.action-link {
+    color: #667eea;
+    font-weight: 500;
+    text-decoration: none;
+    margin: 0 6px;
+}
+
+.action-link:hover {
+    text-decoration: underline;
+}
+
+.action-delete {
+    color: #ff5f6d;
+}
+
+/* ===== FORM ===== */
+.form-box {
+    max-width: 650px;
+    margin: auto;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #444;
+}
+
+input[type="text"],
+input[type="email"] {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.15);
+}
+
+/* ===== BACK LINK ===== */
+.back-link {
+    display: block;
+    margin-top: 25px;
+    text-align: center;
+    text-decoration: none;
+    color: #667eea;
+    font-weight: 500;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    h2 {
+        font-size: 20px;
+    }
+
+    table th,
+    table td {
+        font-size: 13px;
+    }
+
+    .container {
+        padding: 25px;
+    }
+}
